@@ -1,0 +1,330 @@
+[
+  {
+    "timestamp": "2026-08-29 13:37:40",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 4.0,
+    "details": "Candidate looked LOOKING UP for 4.0s",
+    "current_score": 93.7
+  },
+  {
+    "timestamp": "2026-08-29 13:37:45",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 8.03,
+    "details": "Candidate looked LOOKING UP for 8.0s",
+    "current_score": 83.6
+  },
+  {
+    "timestamp": "2026-08-29 13:37:48",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 12.0,
+    "details": "Candidate looked LOOKING UP for 12.0s",
+    "current_score": 73.7
+  },
+  {
+    "timestamp": "2026-08-29 13:37:51",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 14.21,
+    "details": "Returned to screen after 14.2s",
+    "current_score": 68.2
+  },
+  {
+    "timestamp": "2026-08-29 13:37:55",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 4.0,
+    "details": "Candidate looked LOOKING UP for 4.0s",
+    "current_score": 61.9
+  },
+  {
+    "timestamp": "2026-08-29 13:37:59",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 8.05,
+    "details": "Candidate looked LOOKING UP for 8.0s",
+    "current_score": 51.8
+  },
+  {
+    "timestamp": "2026-08-29 13:38:03",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 12.0,
+    "details": "Candidate looked LOOKING UP for 12.0s",
+    "current_score": 41.9
+  },
+  {
+    "timestamp": "2026-08-29 13:38:05",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 13.91,
+    "details": "Returned to screen after 13.9s",
+    "current_score": 37.3
+  },
+  {
+    "timestamp": "2026-08-29 13:38:13",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 4.0,
+    "details": "Candidate looked LOOKING UP for 4.0s",
+    "current_score": 31.3
+  },
+  {
+    "timestamp": "2026-08-29 13:38:17",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 8.03,
+    "details": "Candidate looked LOOKING RIGHT for 8.0s",
+    "current_score": 21.2
+  },
+  {
+    "timestamp": "2026-08-29 13:38:21",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 12.03,
+    "details": "Candidate looked LOOKING RIGHT for 12.0s",
+    "current_score": 11.2
+  },
+  {
+    "timestamp": "2026-08-29 13:38:25",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 16.03,
+    "details": "Candidate looked LOOKING UP for 16.0s",
+    "current_score": 1.2
+  },
+  {
+    "timestamp": "2026-08-29 13:38:29",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 20.04,
+    "details": "Candidate looked LOOKING UP for 20.0s",
+    "current_score": 0.0
+  },
+  {
+    "timestamp": "2026-08-29 13:39:26",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 4.02,
+    "details": "Candidate looked LOOKING UP for 4.0s",
+    "current_score": 93.6
+  },
+  {
+    "timestamp": "2026-08-29 13:39:30",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 8.02,
+    "details": "Candidate looked LOOKING UP for 8.0s",
+    "current_score": 83.6
+  },
+  {
+    "timestamp": "2026-08-29 13:39:34",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 12.02,
+    "details": "Candidate looked LOOKING UP for 12.0s",
+    "current_score": 73.6
+  },
+  {
+    "timestamp": "2026-08-29 13:39:38",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 16.02,
+    "details": "Candidate looked LOOKING UP for 16.0s",
+    "current_score": 63.6
+  },
+  {
+    "timestamp": "2026-08-29 13:39:42",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 20.03,
+    "details": "Candidate looked LOOKING UP for 20.0s",
+    "current_score": 53.6
+  },
+  {
+    "timestamp": "2026-08-29 13:39:46",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 24.02,
+    "details": "Candidate looked LOOKING RIGHT for 24.0s",
+    "current_score": 43.6
+  },
+  {
+    "timestamp": "2026-08-29 13:39:50",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 28.02,
+    "details": "Candidate looked LOOKING UP for 28.0s",
+    "current_score": 33.6
+  },
+  {
+    "timestamp": "2026-08-29 13:39:54",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 32.03,
+    "details": "Candidate looked LOOKING RIGHT for 32.0s",
+    "current_score": 23.6
+  },
+  {
+    "timestamp": "2026-08-29 13:39:58",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 36.02,
+    "details": "Candidate looked LOOKING UP for 36.0s",
+    "current_score": 13.6
+  },
+  {
+    "timestamp": "2026-08-29 13:39:58",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 36.05,
+    "details": "Returned to screen after 36.0s",
+    "current_score": 13.6
+  },
+  {
+    "timestamp": "2026-08-29 13:40:23",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 2.37,
+    "details": "Returned to screen after 2.4s",
+    "current_score": 17.2
+  },
+  {
+    "timestamp": "2026-08-29 13:40:34",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 2.72,
+    "details": "Returned to screen after 2.7s",
+    "current_score": 17.2
+  },
+  {
+    "timestamp": "2026-08-29 13:43:24",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 4.02,
+    "details": "Candidate looked away (LOOKING UP) for 4.0s",
+    "current_score": 93.6
+  },
+  {
+    "timestamp": "2026-08-29 13:43:27",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 6.93,
+    "details": "Returned focus after 6.9s",
+    "current_score": 86.5
+  },
+  {
+    "timestamp": "2026-08-29 13:43:29",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 2.25,
+    "details": "Returned focus after 2.3s",
+    "current_score": 84.7
+  },
+  {
+    "timestamp": "2026-08-29 13:43:39",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 3.93,
+    "details": "Returned focus after 3.9s",
+    "current_score": 79.3
+  },
+  {
+    "timestamp": "2026-08-29 13:43:45",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 4.03,
+    "details": "Candidate looked away (EYES LOOKING DOWN) for 4.0s",
+    "current_score": 73.3
+  },
+  {
+    "timestamp": "2026-08-29 13:43:46",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 5.22,
+    "details": "Returned focus after 5.2s",
+    "current_score": 70.4
+  },
+  {
+    "timestamp": "2026-08-29 13:43:52",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 2.22,
+    "details": "Returned focus after 2.2s",
+    "current_score": 68.8
+  },
+  {
+    "timestamp": "2026-08-29 13:43:55",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 2.75,
+    "details": "Returned focus after 2.7s",
+    "current_score": 65.8
+  },
+  {
+    "timestamp": "2026-08-29 13:44:01",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 4.03,
+    "details": "Candidate looked away (LOOKING RIGHT) for 4.0s",
+    "current_score": 59.9
+  },
+  {
+    "timestamp": "2026-08-29 13:44:05",
+    "event_type": "LOOKING_AWAY",
+    "severity": "MEDIUM",
+    "duration_seconds": 8.01,
+    "details": "Candidate looked away (LOOKING UP) for 8.0s",
+    "current_score": 49.9
+  },
+  {
+    "timestamp": "2026-08-29 13:44:09",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 11.45,
+    "details": "Returned focus after 11.5s",
+    "current_score": 41.4
+  },
+  {
+    "timestamp": "2026-08-29 13:55:03",
+    "event_type": "LOOKING_AWAY",
+    "severity": "LOW",
+    "duration_seconds": 4.02,
+    "details": "Candidate looked away (EYES LOOKING LEFT) for 4.0s",
+    "current_score": 98.2
+  },
+  {
+    "timestamp": "2026-08-29 13:55:03",
+    "event_type": "LOOKING_AWAY_RESOLVED",
+    "severity": "LOW",
+    "duration_seconds": 4.14,
+    "details": "Returned focus after 4.1s",
+    "current_score": 98.1
+  },
+  {
+    "timestamp": "2026-08-29 13:55:52",
+    "event_type": "LOOKING_AWAY",
+    "severity": "LOW",
+    "duration_seconds": 4.03,
+    "details": "Candidate looked away (LOOKING DOWN) for 4.0s",
+    "current_score": 98.2
+  },
+  {
+    "timestamp": "2026-10-16 19:33:55",
+    "event_type": "FACE_ABSENT",
+    "severity": "HIGH",
+    "duration_seconds": 5.03,
+    "details": "Candidate absent for 5.0s",
+    "current_score": 84.7
+  },
+  {
+    "timestamp": "2026-10-16 19:33:56",
+    "event_type": "FACE_ABSENT_RESOLVED",
+    "severity": "MEDIUM",
+    "duration_seconds": 5.99,
+    "details": "Face returned after 6.0s",
+    "current_score": 79.4
+  }
+]

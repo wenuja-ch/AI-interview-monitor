@@ -1,0 +1,22 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Model files / binary weights (optional, uncomment if too large)
+# *.task
+# *.tflite
+
+# Logs / events output (uncomment if you don't want event logs committed)
+# events/event_log.json
+
+# IDE
+.vscode/
+.idea/
